@@ -714,8 +714,8 @@ function renderProfile() {
   $('skillChips').innerHTML = skills.map(x => `<span class="chip">${esc(x)}</span>`).join('');
   const links = [];
   if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(p.email || '')) links.push(`<a class="about-link" href="mailto:${esc(p.email)}"><i class="fa-solid fa-envelope"></i> Email</a>`);
-  if (isHttp(p.linkedin)) links.push(`<a class="about-link" href="${esc(p.linkedin)}" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>`);
-  if (isHttp(p.github)) links.push(`<a class="about-link" href="${esc(p.github)}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>`);
+  if (isHttp(p.linkedin)) links.push(`<a class="about-link" href="${esc(p.linkedin)}" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> Profile</a>`);
+  if (isHttp(p.github)) links.push(`<a class="about-link" href="${esc(p.github)}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Works </a>`);
   $('devLinks').innerHTML = links.join('');
 }
 
